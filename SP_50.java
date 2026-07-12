@@ -1,0 +1,5 @@
+public class SP_50 {
+    public static void main(String[] args) {
+        
+    }
+}
