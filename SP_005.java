@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class SP_5 {
+public class SP_005 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter Your First Digit");

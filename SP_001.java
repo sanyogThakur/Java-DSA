@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class SP_1 {
+public class SP_001 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
