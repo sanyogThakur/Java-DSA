@@ -5,6 +5,7 @@ public class SP_52 {
         for(int i=0;i<a.length-1;i++){
             int smallest = i;
             for(int j=i+1;j<a.length;j++){
+                //Finding Smallest Element In Every Loop For i+1
                 if(a[j] < a[smallest]){
                     smallest = j;
                 }
