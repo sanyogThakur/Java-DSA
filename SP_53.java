@@ -6,7 +6,8 @@ public class SP_53 {
             int current = a[i];
 
             int j=i-1;
-            while (j>=0 && current < a[j]) {
+            while (j>=0 && current < a[j]){
+                //Shifing Big Element In Last/Right
                 a[j+1] = a[j];
                 j--;
             }
