@@ -1,4 +1,4 @@
-public class SP_35 {
+public class SP_035 {
     public static void main(String[] args) {
         int n=4;
 
