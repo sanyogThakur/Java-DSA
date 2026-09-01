@@ -1,4 +1,4 @@
-public class SP_46 {
+public class SP_046 {
 
     public static int buy_sell_stocks(int prices[]){
         int buyPrice = Integer.MAX_VALUE;
